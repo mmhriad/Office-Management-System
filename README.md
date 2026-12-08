@@ -1,16 +1,6 @@
 # Office Management System (OMS)
 
-A relational database and procedural SQL project built using **Oracle SQL** and **PL/SQL**, designed and tested on [OneCompiler](https://onecompiler.com/oracle/44vuv29uc).
-
----
-
-## Course & Author Information
-
-- **Course:** Database Design Lab (`CSE384`)
-- **Institution:** Southeast University — Department of Computer Science and Engineering
-- **Session:** Summer 2026
-- **Author:** Md. Mahmud Hossain
-- **Live Workspace:** [OneCompiler — Oracle OMS](https://onecompiler.com/oracle/44vuv29uc)
+A relational database and procedural SQL project built using **Oracle SQL** and **PL/SQL**, designed and tested on [OneCompiler](https://onecompiler.com/oracle).
 
 ---
 
@@ -59,17 +49,6 @@ The database consists of **10 core relational tables** (plus a practice table `O
 - Loops: Basic `LOOP`, `WHILE LOOP`, and `FOR LOOP`
 - Stored `PROCEDURE` (`greet_employee`) and `FUNCTION` (`get_company_count`)
 - Explicit `CURSOR` (`OPEN`, `FETCH`, `EXIT WHEN c1%NOTFOUND`, `CLOSE`)
-
----
-
-## How to Run
-
-1. **Online (Recommended):** Open the project directly on [OneCompiler](https://onecompiler.com/oracle/44vuv29uc) and click **Run**.
-2. **Local Oracle Database / SQL*Plus / SQL Developer:**
-   ```sql
-   SET SERVEROUTPUT ON;
-   @OMS.sql
-   ```
 
 ---
 
