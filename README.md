@@ -52,7 +52,10 @@ The database consists of **10 core relational tables** (plus a practice table `O
 
 ---
 
-## Diagrams & Resources
+## Diagrams
 
-- **ER Diagram:** [View on Google Drive](https://drive.google.com/file/d/1DuLhuu0oc7qqx0MCJhlmMES1s7iYb-sj/view?usp=sharing)
-- **Relational Schema Diagram:** [View on Google Drive](https://drive.google.com/file/d/1diCTo8LUQIS5cqkInOawPZapWQ2wxCH3/view?usp=sharing)
+### Entity-Relationship (ER) Diagram
+![ER Diagram](diagrams/er-diagram.jpeg)
+
+### Relational Schema Diagram
+![Relational Schema Diagram](diagrams/schema-diagram.jpeg)
